@@ -4,213 +4,93 @@
 ═══════════════════════════════════════════════════ */
 
 /* ── PHOTOS DATA ─────────────────────────────────── */
-const PHOTOS = {
-  1: {
-    images: [
-    'photos/Shits/sh1.png',   // ← first photo
-    'photos/Shits/sh1a.jpg',  // ← swipe right
-    'photos/Shits/sh1b.jpg',  // ← swipe right again
-  ],
-    title: 'stings', date: '2024', location: 'Dubai',
-    letter: 'Can a glance carry more information than a thousand words?',
-    sign: '— M', riddle: 'Who is the person with me?', answer: 'minhaj',
-    quote: 'fuck you minhaajjjjjj', music: 'music/sm11.mp3',
-  },
-  2: {
-    images:[
-      'photos/Shits/sh2.png',
-      'photos/Shits/sh2a.jpg',
-      'photos/Shits/sh2b.jpg',
-      'photos/Shits/sh2c.jpg',
-    ],
-    title: 'SALT FLATS', date: '2024', location: 'Kannur',
-    letter: 'I recommend Vodka.',
-    sign: '— v', riddle: 'who is my fav yellow', answer: 'mom',
-    quote: 'I wanted to take a moment to write this to you ummi simply because people like you are so rare.',
-    music: 'music/sm2.mp3',
-  },
-  3: {
-    images: [
-      'photos/Shits/sh3.png',
-      'photos/Shits/sh3a.jpg',
-      'photos/Shits/sh3b.jpg',
-      'photos/Shits/sh3c.jpg',
-    ],
-    title: 'DESERT HOUR', date: '2024', location: 'Empty Quarter',
-    letter: "I'd stay in the garden",
-    sign: '— M', riddle: 'there is a word under the skeleton', answer: 'manduchiii',
-    quote: 'vodka shot bhai mera hot',
-  },
-  4: {
-    images:[
-      'photos/Shits/sh4.png',
-      'photos/Shits/sh4a.jpg',
-      'photos/Shits/sh4b.jpg',
-      'photos/Shits/sh4c.jpg',
-    ],
-     title: 'eyniverse', date: '2017', location: 'mars',
-    letter: 'BiTCHASTIC', sign: '— E',
-    riddle: 'what is the worst and good thing i have?', answer: 'ego',
-    quote: "Hey Irappi You are honestly one of the best gifts—and most chaotic humans—life has ever thrown at me.",
-    music: 'music/sm4.mp3',
-  },
-  5: {
-     images:[
-      'photos/Shits/sh5.png',
-      'photos/Shits/sh5a.jpg',
-      'photos/Shits/sh5b.jpg',
-      'photos/Shits/sh5c.jpg',
-    ],
-    title: 'illusion', date: '2017', location: 'neptune',
-    letter: 'street cultures', sign: '— m',
-    riddle: 'what makes people cry?', answer: 'memories',
-    quote: "Friends change, life gets busy, and people drift into different schedules, but the good ones always leave a mark.",
-    music: 'music/sm5.mp3',
-  },
-  6: {
-     images:[
-      'photos/Shits/sh6.png',
-      'photos/Shits/sh6a.JPG',
-      'photos/Shits/sh6b.JPG',
-      'photos/Shits/sh6c.jpg',
-    ],
-    title: 'india', date: '2024', location: 'Meeshapulimala',
-    letter: 'sherikkum evdiyaa ennu choicha enikanne valla pidiyilla..',
-    sign: '— M', riddle: 'where is the place?', answer: 'lonavala',
-    quote: 'its funny even though i am still trying to figure out who i truly am loving the world and everything in it only reminds me MORE of how good it is to just simply exist with you brother',
-    music: 'music/sm6.mp3',
-  },
-  7: {
-     images:[
-      'photos/Shits/sh7.png',
-      'photos/Shits/sh7a.JPG',
-      'photos/Shits/sh7b.JPG',
-      'photos/Shits/sh7c.JPG',
-    ], 
-    title: '------------', date: '2024', location: 'tharavad',
-    letter: 'cinco rat', sign: '— M', riddle: 'ut__er_i', answer: 'uttergi',
-    quote: 'I was going to buy you a really expensive, thoughtful, life-changing gift this year.',
-    music: 'music/sm7.mp3',
-  },
-  8: {
-      images:[
-      'photos/Shits/sh8.png',
-      'photos/Shits/sh8a.jpeg',
-      'photos/Shits/sh8b.jpeg',
-      'photos/Shits/sh8c.jpeg',
-    ],
-    
-    title: '------------', date: '2024', location: 'tharavad',
-    letter: 'ONAM', sign: '— M', riddle: 'ut__er_i', answer: 'uttergi',
-    quote: 'I was going to buy you a really expensive, thoughtful, life-changing gift this year.',
-    music: 'music/sm8.m4a',
-  },
-  9: {
-     images:[
-      'photos/Shits/sh9.png',
-      'photos/Shits/sh9a.jpg',
-      'photos/Shits/sh9b.jpg',
-      'photos/Shits/sh9c.jpg',
-    ],
-    title: '------------', date: '2024', location: 'tharavad',
-    letter: 'payamballam', sign: '— M', riddle: 'w__d', answer: 'uttergi',
-    quote: 'em iam not high bruhh its just acting', music: 'music/sm9.m4a',
-  },
-  10: {
-      images:[
-      'photos/Shits/sh10.png',
-      'photos/Shits/sh10a.jpg',
-      'photos/Shits/sh10b.jpg',
-      'photos/Shits/sh10c.JPG',
-    ],
-    
-    title: '------------', date: '2024', location: 'eye',
-    letter: '', sign: '--p',
-    riddle: 'The black opening that regulates how much light enters the eye.', answer: 'pupil',
-    quote: "Im always proud to stand by your side and remind you that you are one of the most genuine, sweetest human beings Ive ever met.",
-    music: 'music/sm10.mp3',
-  },
-  11: {
-       images:[
-      'photos/Shits/sh11.png',
-      'photos/Shits/sh11a.jpg',
-      'photos/Shits/sh11b.jpg',
-      'photos/Shits/sh11c.jpg',
-    ],
-    title: '------------', date: '2002', location: '',
-    letter: '', sign: '', riddle: '', answer: '', quote: '', music: 'music/sm11.mp3',
-  },
+/* ── PHOTOS — built automatically ─────────────────────
+   FILES come from  media.js        (made by build_media.py from your folders)
+   WORDS come from  photos-data.js  (the only file you edit)
+   So there is NOTHING to change in this file when you add a photo.
+──────────────────────────────────────────────────────── */
+const PHOTOS = {};
 
-   12: {
-       images:[
-      'photos/Shits/sh12.jpg',
-      'photos/Shits/sh12a.JPG',
-      'photos/Shits/sh12b.jpg',
-      'photos/Shits/sh12c.JPG',
-    ],
-    title: '------------', date: '2002', location: 'iris',
-    letter: 'enjoy your problem ', sign: '', riddle: '1+1', answer: '11', quote: 'nothing to say to you btw', music: 'music/sm12.mp3',
-  },
+(function buildPhotos() {
+  const media = window.MEDIA      || {};
+  const text  = window.PHOTO_TEXT || {};
 
-  13: {
-       images:[
-      'photos/Shits/sh13.png',
-      'photos/Shits/sh13a.jpg',
-      'photos/Shits/sh13b.jpg',
-      'photos/Shits/sh13c.jpg',
-      'photos/Shits/sh13d.jpg',
-    ],
-    title: '------------', date: '2002', location: 'doggyy',
-    letter: '"<bow pow>" ', sign: '', riddle: '1+1', answer: '11', quote: 'nothing to say to you btw', music: 'music/sm13.mp3',
-  },
+  if (!window.MEDIA) console.warn('media.js not found — run the "Build media list" action on GitHub.');
 
-  14: {
-       images:[
-      'photos/Shits/sh14.png',
-      'photos/Shits/sh14a.jpeg',
-      'photos/Shits/sh14b.jpeg',
-      'photos/Shits/sh14c.jpeg',
-      ],
-    title: '------------', date: '2002', location: 'mountains',
-    letter: '"11:11" ', sign: '', riddle: 'peace = oc--n', answer: 'ocean', quote: 'nothing to say to you btw', music: 'music/sm14.mp3',
-  },
+  new Set([...Object.keys(media), ...Object.keys(text)]).forEach(id => {
+    const m = media[id] || {};
+    const t = text[id]  || {};
+    const images = (Array.isArray(t.images) && t.images.length) ? t.images : (m.images || []);
 
-  15: {
-    images:[
-      'photos/Shits/sh15.jpg',
-      'photos/Shits/sh15a.jpg',
-      'photos/Shits/sh15b.jpg',
-      'photos/Shits/sh15c.jpg',
-      ],
-      title: '------------', date: '++', location: 'india',
-    letter: '"11:11" ', sign: '', riddle: '', answer: '', quote: 'nothing to say to you btw', music: 'music/sm15.mp3',
-  },
+    if (!images.length) {
+      if (t.title || t.letter) console.warn('photos-data.js has words for #' + id + ' but no photo sh' + id + '.jpg was found.');
+      return;
+    }
 
-    16: {
-    images:[
-      'photos/Shits/sh16.jpg',
-      'photos/Shits/sh16a.jpg',
-      'photos/Shits/sh16b.jpg',
-      ],
-      title: '------------', date: '++', location: 'UAE',
-    letter: '"Dubai run" ', sign: '', riddle: '', answer: '', quote: 'nothing to say to you btw', music: 'music/sm16.mp3',
+    PHOTOS[id] = {
+      images,
+      imgSrc:   images[0],
+      title:    t.title    || '------------',
+      date:     t.date     || '',
+      location: t.location || '',
+      letter:   t.letter   || '',
+      sign:     t.sign     || '— M',
+      riddle:   t.riddle   || '',
+      answer:   t.answer   || '',
+      quote:    t.quote    || '',
+      music:    ('music' in t) ? t.music : (m.music || ''),
+      lock:     t.lock     || '',
+    };
+  });
+})();
+
+/* ── BUILD THE GRID FROM THE DATA ───────────────────── */
+function escAttr(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function photoCellHTML(id, p) {
+  const first = p.images[0];
+
+  if (p.lock) {            // locked photo: lock UI until the code is typed
+    return `
+      <div class="photo-cell locked" data-answer="${escAttr(p.lock)}">
+        <img src="${escAttr(first)}" class="locked-photo" alt="" onclick="openPhoto(${id}, event)">
+        <div class="lock-overlay">
+          <div class="lock-icon">🔒</div>
+          <div class="lock-hint">LOCKED<br>ENTER THE CODE</div>
+          <div class="lock-input-wrap">
+            <input class="lock-input" type="text" placeholder="answer..." autocomplete="off" spellcheck="false">
+            <button class="lock-submit" onclick="unlockPhoto(this)">→</button>
+          </div>
+          <div class="lock-wrong">wrong.</div>
+        </div>
+      </div>`;
   }
 
+  const cls = ['photo-cell'];
+  if (p.images.length > 1)    cls.push('is-multi');   // shows the "more photos" badge
+  if (/\.gif$/i.test(first))  cls.push('is-gif');     // shows the GIF badge
+  return `
+      <div class="${cls.join(' ')}" onclick="openPhoto(${id}, event)">
+        <img src="${escAttr(first)}" alt="">
+        <div class="photo-overlay"><span class="overlay-hint">READ →</span></div>
+      </div>`;
+}
 
+function buildPhotoGrid() {
+  const grid = document.getElementById('photoGrid');
+  if (!grid) return;
+  const ids = Object.keys(PHOTOS).sort((a, b) => a - b);
+  const msg = t => '<p style="grid-column:1/-1;padding:60px 20px;text-align:center;font-family:var(--font-mono);font-size:0.55rem;letter-spacing:3px;color:rgba(240,160,20,0.4);text-transform:uppercase;line-height:2;">' + t + '</p>';
+  if (!window.MEDIA) { grid.innerHTML = msg('Photo list not found<br>upload media.js, or run "Build media list" on GitHub'); return; }
+  grid.innerHTML = ids.length
+    ? ids.map(id => photoCellHTML(id, PHOTOS[id])).join('')
+    : msg('No photos found yet<br>name them like sh1.jpg and put them in photos/Shits');
+}
 
-
-
-
-  // ADD MORE PHOTOS HERE:
-  // 12: {
-  //   imgSrc: 'photos/Shits/sh12.jpg',   ← single photo
-  //   images: ['a.jpg','b.jpg','c.jpg'],  ← OR multiple photos (carousel)
-  //   title: 'TITLE', date: '2024', location: 'UAE',
-  //   letter: 'your letter', sign: '— M',
-  //   riddle: 'your riddle', answer: 'answer', quote: 'unlocked quote',
-  //   music: 'music/sm12.mp3',
-  // },
-};
+if (document.getElementById('photoGrid')) buildPhotoGrid();
+else document.addEventListener('DOMContentLoaded', buildPhotoGrid);
 
 /* ── CAROUSEL STATE ──────────────────────────────── */
 let carouselImages = [];
@@ -272,6 +152,7 @@ function openPhoto(id, evt) {
   box.dataset.answer = (data.answer || '').toLowerCase();
   document.getElementById('riddleQuestion').textContent = data.riddle || '';
   document.getElementById('unlockedQuote').textContent  = data.quote  || '';
+  box.style.display = data.riddle ? '' : 'none';   // no riddle written → hide the box
 
   // Music
   const music    = document.getElementById('photoMusic');

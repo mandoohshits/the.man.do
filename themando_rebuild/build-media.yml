@@ -1,0 +1,61 @@
+# Runs by itself whenever you upload into photos/ or music/.
+# It reads the folders, rewrites media.js, and saves it back to the repo.
+# You can also run it by hand: Actions tab -> "Build media list" -> Run workflow.
+name: Build media list
+
+on:
+  push:
+    paths:
+      - 'photos/**'
+      - '**/photos/**'
+      - 'music/**'
+      - '**/music/**'
+      - 'build_media.py'
+      - '**/build_media.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-media
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the repo
+        uses: actions/checkout@v4
+
+      - name: Find the site folder
+        id: site
+        run: |
+          SITE_DIR=""
+          for f in $(git ls-files | grep -E '(^|/)build_media\.py$'); do
+            d=$(dirname "$f")
+            if [ -f "$d/shits.html" ]; then SITE_DIR="$d"; break; fi
+          done
+          if [ -z "$SITE_DIR" ]; then
+            echo "Could not find build_media.py next to shits.html - upload build_media.py into the same folder as shits.html."
+            exit 1
+          fi
+          echo "Site folder: $SITE_DIR"
+          echo "dir=$SITE_DIR" >> "$GITHUB_OUTPUT"
+
+      - name: Build media.js
+        working-directory: ${{ steps.site.outputs.dir }}
+        run: python3 build_media.py
+
+      - name: Save media.js
+        run: |
+          git config user.name  "media-bot"
+          git config user.email "media-bot@users.noreply.github.com"
+          git add "${{ steps.site.outputs.dir }}/media.js"
+          if git diff --cached --quiet; then
+            echo "media.js already up to date - nothing to save."
+          else
+            git commit -m "auto: update media.js"
+            git pull --rebase
+            git push
+          fi
