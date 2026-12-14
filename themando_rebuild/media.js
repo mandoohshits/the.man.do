@@ -7,7 +7,7 @@ window.MEDIA = {
       "photos/Shits/sh1a.jpg",
       "photos/Shits/sh1b.jpg"
     ],
-    "music": ""
+    "music": "music/sm1.mp3"
   },
   "2": {
     "images": [
@@ -23,7 +23,7 @@ window.MEDIA = {
       "photos/Shits/sh3.png",
       "photos/Shits/sh3a.jpg",
       "photos/Shits/sh3b.jpg",
-      "photos/Shits/sh3c.jpg"
+      "photos/Shits/sh3c.png"
     ],
     "music": ""
   },
